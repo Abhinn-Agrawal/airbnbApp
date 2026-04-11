@@ -1,10 +1,5 @@
 package com.example.airbnbApp.dto;
 
-import com.example.airbnbApp.entity.Hotel;
-import jakarta.persistence.Column;
-import jakarta.persistence.ElementCollection;
-import jakarta.persistence.JoinColumn;
-import jakarta.persistence.ManyToOne;
 import lombok.Data;
 
 import java.math.BigDecimal;
